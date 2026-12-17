@@ -11,7 +11,6 @@ Licença conferida no acervo do museu em 17/12/2026.
 |---|---|
 | perfil.webp, perfil-celular.webp | Abertura |
 | rosto.webp, rosto-celular.webp | Mapa do rosto |
-| pele, rosa, tecido, tranca (.webp) | Cards de tecnologias |
 | costas.webp, costas-celular.webp | Fechamento |
 | previa.jpg | Imagem que aparece ao mandar o link |
 
@@ -23,5 +22,8 @@ Pertencem a ela ou a quem fotografou. Usadas só para apresentar a proposta, **s
 |---|---|
 | patricia.webp, patricia-consultorio.webp | https://drapatriciamenezes.com.br/ |
 | consulta.webp | https://www.instagram.com/drapatriciamenezes/p/DdcHnwWlxyc/ (corte sem a paciente) |
+| laser-co2.webp | Quadro do vídeo https://www.instagram.com/drapatriciamenezes/reel/Db_xTzXIzvb/ (a legenda diz Laser CO₂) |
+| endolaser.webp | Quadro do vídeo https://www.instagram.com/drapatriciamenezes/reel/DaNzT9NI98l/ (aparelho LiftEndo) |
+| microagulhada.webp | Quadro do vídeo https://www.instagram.com/drapatriciamenezes/reel/DdHV-vFlCjT/ (a legenda do vídeo diz radiofrequência microagulhada) |
 
 Nenhum paciente aparece e nenhuma foto de antes e depois foi usada.
