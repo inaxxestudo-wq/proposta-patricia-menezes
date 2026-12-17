@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem;
+  --text-display: clamp(3rem, 6.6vw, 7.25rem); --text-section: clamp(2.25rem, 3.9vw, 4.25rem); --text-title: clamp(1.375rem, 0.7vw + 1.1rem, 1.875rem); --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem); --text-numero: clamp(3.5rem, 6vw, 6rem); --text-relato: clamp(1.75rem, 2.5vw, 2.75rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-short: 240ms; --dur-long: 900ms; --dur-luz: 1300ms;
+  --container: 1320px; --gutter: 64px; --section-gap: 144px;
+  --z-raised: 2; --z-barra: 300; --z-toast: 500;
+  /* Pedra cinza do mármore, vinho e rosado */
+  --color-paper: oklch(94.5% 0.005 30); --color-paper-2: oklch(90% 0.009 25); --color-paper-3: oklch(85% 0.012 22);
+  --color-ink: oklch(25% 0.045 12); --color-ink-2: oklch(40% 0.035 14); --color-muted: oklch(46% 0.03 16); --color-rule: oklch(79% 0.015 20);
+  --color-pedra: oklch(22% 0.007 35); --color-pedra-2: oklch(29% 0.009 30); --color-risco: oklch(43% 0.012 28);
+  --color-claro: oklch(96% 0.007 35); --color-claro-2: oklch(82% 0.012 30);
+  --color-accent: oklch(83% 0.065 22); --color-accent-2: oklch(90% 0.045 24); --color-accent-ink: var(--color-ink); --color-focus: oklch(48% 0.12 12);
+  --font-display: "Forum", "Palatino Linotype", Palatino, serif; --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --display-weight: 400; --tracking-display: -0.018em;
+}
