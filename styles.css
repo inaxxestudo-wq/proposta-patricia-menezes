@@ -135,6 +135,7 @@ address p { flex-basis: 100%; }
 address b { font-weight: 600; }
 .rodape { background: var(--color-pedra); padding-bottom: var(--space-2xl); }
 .rodape .container > :first-child { padding-top: var(--space-xl); border-top: 1px solid var(--color-risco); }
+.rodape__logo { width: 112px; height: auto; margin-bottom: var(--space-lg); }
 .rodape__nome { font-family: var(--font-display); font-size: var(--text-section); line-height: 1.2; }
 .rodape p:not(.rodape__nome) { color: var(--color-claro-2); }
 .barra { display: none; }
