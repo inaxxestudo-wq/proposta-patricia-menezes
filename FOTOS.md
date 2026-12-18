@@ -22,7 +22,7 @@ Pertencem a ela ou a quem fotografou. O ensaio foi enviado por ela; as do Instag
 |---|---|
 | patricia.webp, patricia-clinica.webp | Ensaio profissional enviado pela Dra. Patricia pelo WhatsApp em 18/12/2026 (arquivos IMG_4100 e IMG_4097, câmera Sony, jan/2026). Originais guardados fora do site |
 | consulta.webp | https://www.instagram.com/drapatriciamenezes/p/DdcHnwWlxyc/ (corte sem a paciente) |
-| laser-co2.webp | Pexels, foto 12556700 (https://www.pexels.com/photo/12556700/), licença Pexels: uso livre, crédito não obrigatório. Ilustrativa, não é a clínica. Cortada para tirar o nome de outra clínica na toalha |
+| laser-co2.webp | Foto enviada pela Dra. Patricia em 18/12/2026 (laserCO2.HEIC, iPhone): ela com o aparelho Lunya (Bioset) no consultório. Original guardado fora do site |
 | endolaser.webp | Quadro do vídeo https://www.instagram.com/drapatriciamenezes/reel/DaNzT9NI98l/ (aparelho LiftEndo) |
 | microagulhada.webp | Pexels, foto 12556701 (https://www.pexels.com/photo/12556701/), licença Pexels: uso livre, crédito não obrigatório. Ilustrativa, não é a clínica |
 
